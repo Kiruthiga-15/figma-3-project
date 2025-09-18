@@ -440,7 +440,7 @@ border-radius: 20px;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    gap: 2rem; 
+    gap: 1px; 
 }
 @media (max-width:768px) {
     .section-9{
